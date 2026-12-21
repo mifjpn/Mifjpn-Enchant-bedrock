@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Enchant & Grimoires PBR (Bedrock)",
+    "description": "Levitating 3D Attachable Grimoires, Hovering Arcane Sigils, 128x Enchanting Altar PBR & Aurora Glint for Bedrock 26.0+",
+    "uuid": "09d464a9-2288-5b88-8aa5-3aa2037af52e",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "de89b00d-add4-5a98-a2f1-2a04eb2b2355",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

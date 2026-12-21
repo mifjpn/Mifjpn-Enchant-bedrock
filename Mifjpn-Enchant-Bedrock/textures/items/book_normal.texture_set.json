@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "book_normal",
+    "metalness_emissive_roughness": "book_normal_mer",
+    "normal": "book_normal_normal"
+  }
+}
