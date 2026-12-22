@@ -8,8 +8,6 @@
 
 Procedural **Levitating 3D Attachable Grimoires, 128x128 Enchanting Altar PBR & Aurora Glint Overlay (`Mifjpn-Enchant-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを一切使用せず、**呼吸揺らぎ＆回転する浮遊魔法陣プレート付きの 3D Attachable 手持ち魔導書全5種**、エンチャント台（黒曜石・真紅ベルベット・ダイヤ象嵌・浮遊3D本）の 128x PBR 一式、およびオーロラ波形エンチャントグレア（`enchanted_item_glint.png`）を `NumPy` + `Pillow` から完全自動合成するオーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -29,9 +27,6 @@ Procedural **Levitating 3D Attachable Grimoires, 128x128 Enchanting Altar PBR & 
 | :--- | :--- |
 | **`Mifjpn-Enchant-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D grimoire, enchanting altar PBR & glint overlay |
 | `Mifjpn-Enchant-Bedrock/` | Unpacked 3D tomes, attachables, altar PBR, entity book PBR, glint & `pack_icon.png` |
-| `enchant_solver.py` | Periodic noise perturbation, Gaussian kernel & DirectX (`-Y`) normal/MER serializer |
-| `enchant_assets.py` | 3D levitating grimoire builder, 128x book/altar PBR, aurora glint & `pack_icon.png` |
-| `build_enchant_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
